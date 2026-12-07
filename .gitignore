@@ -11,3 +11,6 @@
 
 # rspec failure tracking
 .rspec_status
+
+# This is a library: applications lock their own dependencies.
+/Gemfile.lock
